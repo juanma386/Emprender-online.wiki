@@ -1,0 +1,2 @@
+Únete a nuestro canal de Telegram y accede a contenido exclusivo, promociones especiales y comunícate directamente con nuestro equipo. 
+> 1. ¡Síguenos ahora! [Canal de Telegram Argentina](https://t.me/hexome_argentina)
