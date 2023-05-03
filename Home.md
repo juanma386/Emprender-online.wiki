@@ -6,4 +6,4 @@ Además, nuestra wiki está abierta a la colaboración de todos los miembros de 
 
 Así que adelante, exploren nuestra wiki y no duden en contribuir con su propio contenido o hacer preguntas en caso de tener alguna duda. Juntos, podemos crear una fuente de información valiosa y útil para todos los emprendedores que buscan alcanzar el éxito en línea. ¡Bienvenidos a nuestra wiki!
 
-Para obtener mas datos se les sugiere que vean el sidebar donde hay mas datos de reelevancia.
+Para obtener mas datos se les sugiere que vean el sidebar "**Pages**" donde hay mas datos de reelevancia.
