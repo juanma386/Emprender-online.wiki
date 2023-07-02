@@ -7,12 +7,14 @@ Además, en nuestros grupos, tendrán la oportunidad de conectarse con otros emp
 También ofrecemos un espacio para la comunicación y el intercambio de ideas entre nuestros miembros. Si tienen alguna pregunta, inquietud o simplemente quieren compartir sus propias experiencias, no duden en publicar en nuestros grupos. Estamos aquí para apoyarnos mutuamente y ayudarnos a alcanzar nuestros objetivos empresariales en línea.
 
 Así que adelante, únanse a nuestros grupos y no duden en participar en las discusiones, compartir sus propias experiencias y hacer preguntas. Juntos, podemos mejorar nuestras ventas en línea y alcanzar el éxito empresarial que buscamos. ¡Bienvenidos de nuevo y esperamos verlos pronto en nuestros grupos de emprendedores en línea en Facebook!
-
+https://www.facebook.com/groups/estrategiasenmarketing/
 
 ## Listado Emprender
+### Contraseñas y contenidos para acceder a los contenidos protegidos de otros grupos:
+* ["Estrategias de Marketing en Grupos de Facebook para Empresarios"](https://www.facebook.com/groups/6552793301406113)
+### Grupos de participación:
 * ["Negocios en Facebook: Grupos para Emprendedores"](https://www.facebook.com/groups/992565392125104)
 * ["Conexiones de Negocios: Grupos de Facebook para Networking"](https://www.facebook.com/groups/579414654168045)
-* ["Estrategias de Marketing en Grupos de Facebook para Empresarios"](https://www.facebook.com/groups/6552793301406113)
 * ["Generando Ventas: Grupos de Facebook para Emprendedores"](https://www.facebook.com/groups/774971247625723)
 * ["Emprender en Facebook: Grupos de Apoyo para Empresarios"](https://www.facebook.com/groups/894379171834267)
 * ["Inversiones y Finanzas en Grupos de Facebook para Emprendedores"](https://www.facebook.com/groups/1216012875720665)
